@@ -10,7 +10,7 @@
   "files": ["index.mjs", "runtime/*.py", "README.md", "LICENSE"],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wtz44/magpie-plugin-Pirten-compact.git"
+    "url": "git+https://github.com/kkstone/magpie-plugin-Pirten-compact.git"
   },
   "license": "MIT",
   "keywords": ["magpie", "magpie-plugin", "opencode", "opencode-plugin", "pirten", "t3code", "codex"],

@@ -7,7 +7,7 @@
 需要 Magpie 和 Python 3.7+。Windows 默认寻找 `python`，其他系统寻找 `python3`。找不到时，在 Magpie 插件设置中把 `python` 设为解释器的完整路径。
 
 ```sh
-magpie plugin add github:wtz44/magpie-plugin-Pirten-compact
+magpie plugin add github:kkstone/magpie-plugin-Pirten-compact
 magpie plugin login pirten-compact
 ```
 
