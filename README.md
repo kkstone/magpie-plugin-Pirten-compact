@@ -1,13 +1,13 @@
 # magpie-plugin-Pirten-compact
 
-## About this fork
+## 关于本分支
 
-Forked from [wtz44/magpie-plugin-Pirten-compact](https://github.com/wtz44/magpie-plugin-Pirten-compact).
+本仓库 fork 自 [wtz44/magpie-plugin-Pirten-compact](https://github.com/wtz44/magpie-plugin-Pirten-compact)。
 
-Changes made in this fork:
+本分支的修改：
 
-- Lowered the minimum Python requirement to Python 3.7+.
-- Fixed same-task automatic context handoff for WorkBuddy and other agents, so the handoff continues within the same client task/session without starting a new one.
+- 将 Python 最低版本要求降至 3.7+。
+- 修复 WorkBuddy 等 agent 的同任务自动交接，使交接在当前客户端的同一任务/会话内继续，不会新建任务。
 
 为 Pirten 的 GPT-6.3 Astra 提供 Responses 上下文交接，并附带 T3 Code 本地转发入口。其他模型和已有供应商配置保持原样。
 
