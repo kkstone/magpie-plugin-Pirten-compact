@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.tgz
+*.log
+.env
+.env.*
+runtime/encoding/
